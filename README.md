@@ -48,7 +48,7 @@ Then visit `http://localhost:8000`. The site can also be published with GitHub P
 ## Contact
 
 - GitHub: https://github.com/Abbas-Ahmad1
-- LinkedIn: https://www.linkedin.com/in/abbas-ahmad-6b84b3257
+- LinkedIn: https://www.linkedin.com/in/i-abbas-ahmad
 - WhatsApp: https://wa.me/923070070074
 - X: https://x.com/i_abbas10
 - Instagram: https://www.instagram.com/abbasii.10
